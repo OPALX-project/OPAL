@@ -147,8 +147,8 @@ SigmaGenerator::SigmaGenerator(double I,
         double Kz = K3 * f / (tmp * sz);
 
         return -0.5 * Kx * x_m * x_m
-               -0.5 * Kz * z_m * z_m
-               -0.5 * Ky * l_m * l_m * gamma2_m;
+               -0.5 * Ky * z_m * z_m
+               -0.5 * Kz * l_m * l_m * gamma2_m;
      };
 }
 
